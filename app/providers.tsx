@@ -8,6 +8,7 @@ import { http } from 'viem';
 import { createConfig } from 'wagmi';
 import { type ReactNode, useState } from 'react';
 
+// Create Wagmi config
 const config = createConfig({
   chains: [base],
   transports: {
@@ -38,3 +39,4 @@ export function Providers(props: { children: ReactNode }) {
     </WagmiProvider>
   );
 }
+
